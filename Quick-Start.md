@@ -18,4 +18,6 @@ All of role names (Healer), short class names (AST), long class names (Astrologi
 
 ![](https://puu.sh/HZtnU.png)
 
+To cancel your sign-up, either use the "Rescind sign-up button" or use the /leave command.
+
 For advanced features or raid leader info, check out the other pages in the sidebar!
