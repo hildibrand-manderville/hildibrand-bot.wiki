@@ -1,6 +1,6 @@
 # Discord Errors
 
-**"This interaction has failed"**
+**"This interaction failed"**
 
 ![](https://puu.sh/HZvrT.png)
 
