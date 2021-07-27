@@ -15,4 +15,4 @@ A raid leader / admin has just deleted the post made by the bot, rather than usi
 
 **Raid list doesn't update**
 
-There's a 1000 character limit for "group boxes" in the messages that the bot uses. Emoji codes take up to 30 characters per emoji. If you suspect this is happening, please report this with a screenshot.
+There's a 1000 character limit for "group boxes" in the messages that the bot uses. Emoji codes take up to 30 characters per emoji. If you suspect a raid setup reached this cap, please report this with a screenshot.
