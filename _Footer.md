@@ -1,0 +1,1 @@
+If ever there was a crime to be solved, Hildibrand would surely be there to crack the case. Perhaps the greatest case of his time was Dalamud, and the prophecy foretelling its descent. Believing himself a hero of destiny, Hildibrand did bravely propel himself into the moon's path, but, alas, was never heard from again.
