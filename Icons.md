@@ -4,7 +4,7 @@ Common player icons and explanation:
 
 ![](https://puu.sh/HZtqF.png)  Sprout: This person has joined their first raid.
 
-![](https://puu.sh/HZts6.png)  Cutscene: This person has signified that they will be recording audio and/or video of the run.
+![](https://puu.sh/HZts6.png)  Cutscene: This person has signified that they will be recording audio and/or video of the run. (`/option camera`)
 
 ![](https://puu.sh/HZtrP.png)  Sword for Hire: This person is signed up as a backup.
 
