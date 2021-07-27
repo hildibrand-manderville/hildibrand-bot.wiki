@@ -5,7 +5,9 @@ You can either join a raid by clicking the buttons directly under the message of
 ![](https://puu.sh/HZtiu.png)
 
 To participate in a raid, simply click "Participate in this raid!", and you will be added to the raid setup.
+
 If you want to act as a backup - somebody that would fill up a group close to it's completion, click "... as backup" instead.
+
 If you are not sure yet if you can come, you can click "... as uncertain" - if the server admin has enabled this feature.
 
 You can not display your classes with the buttons (due to Discord limitations), use the /join command instead for that.
