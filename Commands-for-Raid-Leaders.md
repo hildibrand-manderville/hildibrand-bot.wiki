@@ -9,5 +9,5 @@ Sets the specified raid to "locked" state. This will disable all joins or leaves
 `/modify <add|remove> <raid-number> <@username>`
 Adds or removes a player from a given raid. This bypasses player/group limits, as well as locked state.
 
-`/modify <edit-name|edit-description|edit-options>`
+`/modify <edit-name|edit-description|edit-options> <new-value>`
 Changes settings for an existing raid and refreshes the raid information. It will also update lodestone data (if applicable).
