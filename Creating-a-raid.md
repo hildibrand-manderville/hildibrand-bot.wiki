@@ -17,7 +17,7 @@ Settings can be zero or more of these (space or comma seperated):
  - unsync: Flags the raid as Unsync
  - no-notifications: Disables all DM notifications for this raid, even for people with notifications turned on
 
-Max. Players is a number of how many players are allowed to join. `/modify` add will always bypass this.
+Max. Players is a number of how many players are allowed to join. `/modify add` will always bypass this.
 
 Classes work the same as for the /join command. This gets ignored if you use no-self-join.
 
