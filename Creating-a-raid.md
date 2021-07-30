@@ -4,7 +4,7 @@ Creates a raid in the channel you are typing this command.
 
 If the raid name matches a FF14 duty name, information from lodestone, such as level and a banner image will be displayed. You can use full raid names, such as "The Navel (Extreme)" or shorthands, such as "Titan EX". For a list of these, check [this list](https://github.com/hildibrand-manderville/mil-discord-bot/wiki/Raid+Names).
 
-Time can be either an exact date, such as 2021-07-20 12:34, or a relative date like "tomorrow 20:15" or "Sunday 15:00".
+Time can be either an exact date, such as 2021-07-20 12:34, or a relative date like "tomorrow 20:15" or "Sunday 15:00". If you use "now" as the time, this will disable auto-locking and notifications.
 
 Description is a free form text which is displayed in the raid message.
 
