@@ -36,3 +36,7 @@ Set your nickname for raid lists (preferably your character name).
 Enable or disable DM notifications by the bot before raids start. Make sure you also have set Discord to allow server members to DM you. These notifications differ depending on how you joined and server settings, but generally look like this:
 
 ![](https://puu.sh/HZtEn.png)
+
+`/version`
+
+Shows some information about the bot.
