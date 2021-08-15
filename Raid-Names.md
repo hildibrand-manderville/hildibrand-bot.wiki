@@ -1,4 +1,4 @@
-Updated: 2021-07-27:
+Updated: 2021-08-15:
 
 ```
 Sastasha
@@ -128,6 +128,7 @@ The Minstrel's Ballad: Thordan's Reign
 The Minstrel's Ballad: Nidhogg's Rage
  - Nidhogg EX
 Containment Bay S1T7 (Extreme)
+ - Sephirot
 Containment Bay P1T6 (Extreme)
 Containment Bay Z1T9 (Extreme)
 The Pool of Tribute
