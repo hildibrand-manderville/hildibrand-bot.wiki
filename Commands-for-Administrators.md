@@ -40,4 +40,12 @@ This allows you to use a channel for displaying a list of currently active raids
 
 `/soption server-icon-shows-raids <true|false>`
 
+If enabled, dynamically updates the server icon to display a badge with the current number of open raids. Your server icon is cached on the bot. To force it to clear, use `/reinitialize`. Disabling this feature stops updating the icon and does not change it anymore from that point on.
+
+![](https://puu.sh/I7FwB.png)
+
 `/soption set-role-for-notifications [role]`
+
+Sets a role which users can add themselves to with `/option ping-for-raids` to get pinged whenever anybody creates a raid post. This role should not have any permissions.
+
+**Requires the bot to have the "manage roles" permission!**
