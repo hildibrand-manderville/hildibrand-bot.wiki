@@ -29,3 +29,15 @@ Sets the amount of minutes before raid start when a DM is sent to all members in
 ```
 
 These commands set the roles for [creators](https://github.com/hildibrand-manderville/mil-discord-bot/wiki/Creating-a-raid), [raid leaders](https://github.com/hildibrand-manderville/mil-discord-bot/wiki/Commands-for-Raid-Leaders) and administrators. If a role is left __blank__, it will allow these commands for __nobody__. The server owner always has access to all commands.
+
+`/soption set-raidlist-channel [list-channel] [post-channel]`
+
+This allows you to use a channel for displaying a list of currently active raids. This channel should be read only for everyone to have a quick overview about currently open raids. Leave blank to disable. The additional argument `post-channel` also allows you to add a direct link to the channel where the raids themselves can be found (the channel where `/create` is used in)
+
+**Requires the bot to have "send messages" permission in `list-channel`!**
+
+![](https://puu.sh/I7Fbt.png)
+
+`/soption server-icon-shows-raids <true|false>`
+
+`/soption set-role-for-notifications [role]`
