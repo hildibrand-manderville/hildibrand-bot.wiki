@@ -37,6 +37,10 @@ Enable or disable DM notifications by the bot before raids start. Make sure you 
 
 ![](https://puu.sh/HZtEn.png)
 
+`/option ping-for-raids <true|false>`
+
+Sets if you want to get added to a role which gets pinged every time a raid is created by somebody.
+
 `/version`
 
 Shows some information about the bot.
